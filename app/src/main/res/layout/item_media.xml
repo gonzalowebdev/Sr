@@ -5,7 +5,7 @@
     android:background="@drawable/card"
     android:gravity="center_vertical"
     android:orientation="horizontal"
-    android:padding="10dp">
+    android:padding="12dp">
 
     <ImageView
         android:id="@+id/thumb"
@@ -30,7 +30,7 @@
             android:singleLine="true"
             android:textColor="@color/text"
             android:textSize="15sp"
-            android:textStyle="bold" />
+            android:fontFamily="sans-serif-medium" />
 
         <TextView
             android:id="@+id/meta"

@@ -78,11 +78,10 @@ class MainActivity : Activity() {
             tv.gravity = Gravity.CENTER
             tv.textSize = 14f
             tv.setTypeface(tv.typeface, if (on) Typeface.BOLD else Typeface.NORMAL)
-            tv.setTextColor(getColor(if (on) R.color.white else if (ok) R.color.text2 else R.color.disabled))
+            tv.setTextColor(getColor(if (on) R.color.accent else if (ok) R.color.text2 else R.color.disabled))
             if (on) {
                 tv.setBackgroundResource(R.drawable.seg_on)
                 tv.elevation = dp(3).toFloat()
-                tv.setShadowLayer(2f, 0f, 1f, 0x66000000)
             }
             tv.layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f)
             if (ok) tv.setOnClickListener { pick(i) }

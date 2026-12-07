@@ -1,7 +1,7 @@
 <resources>
-    <color name="text">#ECEFF4</color>
-    <color name="text2">#9AA1AF</color>
-    <color name="disabled">#5A606D</color>
+    <color name="text">#E8EAEE</color>
+    <color name="text2">#8A909B</color>
+    <color name="disabled">#555B66</color>
     <color name="white">#FFFFFF</color>
-    <color name="accent">#FF5A4D</color>
+    <color name="accent">#FF7A66</color>
 </resources>
